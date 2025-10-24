@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   </head>
 <body>
-  <h1>PolyParrot Spanish</h1>
-  <p>Welcome! This is the official support page for the PolyParrot Spanish app.</p>
+  <h1>PolyParrot Turkish</h1>
+  <p>Welcome! This is the official support page for the PolyParrot Turkish app.</p>
   <p>If you have any questions or feedback, please contact us at <a href="mailto:app297196@gmail.com">app297196@gmail.com</a>.</p>
 </body>
 
@@ -14,7 +14,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>PolyParrot Spanish respects your privacy. This page explains what data we collect and how it is used.</p>
+  <p>PolyParrot Turkish respects your privacy. This page explains what data we collect and how it is used.</p>
 
   <h2>Data Collection</h2>
   <ul>
